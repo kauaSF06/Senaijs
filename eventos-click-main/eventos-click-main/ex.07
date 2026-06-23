@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ATIVIDADE 7 </title>
+    </head>
+<body>
+    <h1>ATIVIDADE 7</h1>
+        <button onclick ="exibirMensagem()">
+            Botão
+        </button>
+<script>
+    function exibirMensagem(){
+        alert(`senhor butqueiro, chame pra mim no balcão`)
+    }
+</script>
+</body>
+</html>

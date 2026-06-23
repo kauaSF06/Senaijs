@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM - Exercício 07</title>
+
+    <style>
+        /* Estilo da caixa principal */
+        .caixa {
+            width: 300px;
+            height: 150px;
+            background-color: green;
+            border-radius: 50%;
+
+            /* Centraliza o conteúdo dentro da caixa */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            /* Pequeno espaçamento abaixo da caixa */
+            margin-bottom: 16px;
+        }
+
+        /* Melhor deixar o h2 separado para o CSS ficar mais claro */
+        .caixa h2 {
+            text-align: center;
+            color: white;
+        }
+
+        /* Estilo básico para o botão */
+        button {
+            padding: 10px 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="caixa">
+        <h2>Atividade DOM-11</h2>
+    </div>
+
+    <button id="botao" type="button">
+        Trocar cor
+    </button>
+
+    <script>
+        // Pegamos o botão pelo id
+        const botao = document.getElementById("botao");
+
+        // querySelector pega o primeiro elemento que encontrar com a classe .caixa
+        // Nesse caso é mais simples do que usar getElementsByClassName
+        const caixa = document.querySelector(".caixa");
+
+        // Guardamos o estado atual da cor
+        let corAtual = "green";
+
+        // Quando o botão for clicado, a cor será alternada
+        botao.addEventListener("click", function () {
+            if (corAtual === "green") {
+                caixa.style.backgroundColor = "red";
+                corAtual = "red";
+            } else {
+                caixa.style.backgroundColor = "green";
+                corAtual = "green";
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM-EX07 </title>
+    </head>
+    <style>
+        .caixa{
+            width: 300px;           
+            height: 150px;          
+            background-color: gray; 
+            border-radius: 50%; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            h2{
+                text-align: center;
+            }
+        }
+    </style>
+<body>
+    <div class="caixa">
+        <h2>atividade DOM-11</h2>
+    </div>
+    <button onclick="trocaCor()">
+        troca de cores
+    </button>
+    
+    <Script>
+        function trocaCor(){
+       const caixa = document.getElementsByClassName("caixa")
+       caixa[0].style.backgroundColor = "#00FFFF"
+       
+
+    }  
+        
+    </Script>
+</body>
+</html>

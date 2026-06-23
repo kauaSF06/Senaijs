@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ATIVIDADE 6 </title>
+    </head>
+<body>
+    <h1>ATIVIDADE 6</h1>
+        <button onmouseup ="exibirMensagem()">
+            Botão
+        </button>
+<script>
+    function exibirMensagem(){
+        alert(`botao clicado`)
+    }
+</script>
+</body>
+</html>

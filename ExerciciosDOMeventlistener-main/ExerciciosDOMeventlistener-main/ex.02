@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Eventos</title>
+    <style>
+        .quadrado{
+            width: 100px;
+            height: 100px;
+            background-color: gray;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <button id="iniciar">Iniciar Clique</button>
+    <button id="parar">Parar Clique</button>
+
+    <div id="quadrado" class="quadrado"></div>
+
+    <script>
+        let quadrado = document.getElementById("quadrado");
+        let iniciar = document.getElementById("iniciar");
+        let parar = document.getElementById("parar");
+
+        function mudarCor() {
+            quadrado.style.backgroundColor = "green";
+        }
+
+        iniciar.addEventListener("click", function() {
+            quadrado.addEventListener("click", mudarCor);
+        });
+
+        parar.addEventListener("click", function() {
+            quadrado.removeEventListener("click", mudarCor);
+        });
+    </script>
+
+</body>
+</html>

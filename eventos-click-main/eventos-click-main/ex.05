@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ATIVIDADE 5 — Cofre Secreto</title>
+    </head>
+<body>
+    <h1>ATIVIDADE 5 — Cofre Secreto</h1>
+        <button onmousedown="exibirMensagem()">
+            Botão
+        </button>
+<script>
+    function exibirMensagem(){
+        alert(`botao clicado`)
+    }
+</script>
+</body>
+</html>

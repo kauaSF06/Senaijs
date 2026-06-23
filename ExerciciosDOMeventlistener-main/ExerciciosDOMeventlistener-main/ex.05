@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Atividade 5</title>
+</head>
+<body>
+
+    <button id="ativar">Ativar Evento</button>
+    <button id="remover">Remover Evento</button>
+
+    <p id="texto">Clique em mim quando o evento estiver ativado.</p>
+
+    <script>
+        let texto = document.getElementById("texto");
+        let ativar = document.getElementById("ativar");
+        let remover = document.getElementById("remover");
+
+        function alterarTexto() {
+            texto.innerHTML = "O texto foi alterado!";
+        }
+
+        ativar.addEventListener("click", function() {
+            texto.addEventListener("click", alterarTexto);
+        });
+
+        remover.addEventListener("click", function() {
+            texto.removeEventListener("click", alterarTexto);
+        });
+    </script>
+
+</body>
+</html>

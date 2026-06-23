@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        #caixa{
+            width: 100px;
+            height: 100px;
+            box-shadow: 5px 5px 10px;
+        }
+    </style>
+<head>
+    <title>Atividade 5</title>
+</head>
+
+<body>
+     
+    <div id="caixa">
+
+    </div>
+
+    <button id="ativar">Ativar Evento</button>
+    <button id="remover">Remover Evento</button>
+
+    
+    <script>
+        let remover = document.getElementById("remover");
+        let ativar = document.getElementById("ativar");
+        let caixa = document.getElementById("caixa")
+
+        function alterarcor(){
+            caixa.style.backgroundColor = "blue"
+        }
+
+        ativar.addEventListener("click", function(){
+            caixa.addEventListener("click", alterarcor)
+        })
+
+        remover.addEventListener("click", function(){
+            caixa.addEventListener("click", alterarcor)
+        })
+
+    </script>
+
+</body>
+</html>

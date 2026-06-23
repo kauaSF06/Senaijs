@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ATIVIDADE lista 01 </title>
+    </head>
+<body>
+    <h1>ATIVIDADE lista 02</h1>
+        <button onclick = "calcularSoma()">calcular soma</button>
+        <button onclick = "calcularMult()">multiplixaçao</button> 
+        <button onclick = "Comparar()">Comparar</button>
+
+<script>
+    
+    function calcularSoma(){
+        let num1 = Number(prompt("digite um numero"))
+        let num2 = Number(prompt("digite outro numero"))
+        let soma = num1 + num2
+        alert(`a soma dos numeros e: ${soma}`)
+    }
+    function calcularMult(){
+        let num1 = Number(prompt("digite um numero"))
+        let num2 = Number(prompt("digite outro numero"))
+        let resultado = num1 * num2
+        alert(`${num1} x ${num2} = ${resultado}`)
+
+    }
+    function Comparar(){
+        let num1 = Number(prompt("digite um numero"))
+        let num2 = Number(prompt("digite outro numero"))
+        if(num1>num2){
+            alert(`o ${num1} e maior`)
+        }else{
+            alert(`o ${num2} e maior `)
+        }
+    }
+</script>
+</body>
+</html>

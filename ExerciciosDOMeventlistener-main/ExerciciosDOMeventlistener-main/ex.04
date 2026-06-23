@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Move</title>
+</head>
+<body>
+
+    <button id="ativar">Ativar Mouse</button>
+    <button id="desativar">Desativar Mouse</button>
+
+    <p id="coordenadas">X: 0 | Y: 0</p>
+
+    <script>
+        let ativar = document.getElementById("ativar");
+        let desativar = document.getElementById("desativar");
+        let coordenadas = document.getElementById("coordenadas");
+
+        function mostrarCoordenadas(evento) {
+            coordenadas.innerHTML =
+                "X: " + evento.clientX +
+                " | Y: " + evento.clientY;
+        }
+
+        ativar.addEventListener("click", function() {
+            document.addEventListener("mousemove", mostrarCoordenadas);
+        });
+
+        desativar.addEventListener("click", function() {
+            document.removeEventListener("mousemove", mostrarCoordenadas);
+        });
+    </script>
+
+</body>
+</html>

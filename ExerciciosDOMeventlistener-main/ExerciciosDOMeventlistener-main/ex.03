@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Eventos</title>
+</head>
+<body>
+
+    <button id="ativar">Ativar Contador</button>
+    <button id="desativar">Desativar Contador</button>
+
+    <script>
+        let ativar = document.getElementById("ativar");
+        let desativar = document.getElementById("desativar");
+
+        let contador = 0;
+
+        function mais_um() {
+            contador++;
+            alert("O contador é " + contador);
+        }
+
+        ativar.addEventListener("click", mais_um);
+
+        desativar.addEventListener("click", function() {
+            ativar.removeEventListener("click", mais_um);
+        });
+    </script>
+
+</body>
+</html>

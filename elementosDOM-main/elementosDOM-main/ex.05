@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ATIVIDADE lista 02 </title>
+    </head>
+    <style>
+        .caixa{
+            height: 100px;
+            width: 150px;
+            background-color: grey;
+            display: flex;
+            h2{
+                text-align: center;
+            }
+        }
+    </style>
+<body>
+    <div class = "caixa">
+        <h2> time e vasco da gama..</h2>
+    </div>
+    
+    
+    <Script>
+        let caixa = document.querySelector(".caixa")
+        caixa.style.backgroundColor = "black"
+        document.getElementsByTagName("h2")[0].style.color = "white"
+    </Script>
+</body>
+</html>

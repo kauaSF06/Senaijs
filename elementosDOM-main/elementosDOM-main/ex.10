@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM-EX07 </title>
+    </head>
+    <style>
+        .caixa{
+            height: 100px;
+            width: 100px;
+            border: solid black;
+        }
+    </style>
+<body>
+    <div class="caixa"></div>
+    <div class="caixa"></div>
+    <div class="caixa"></div>
+    <div class="caixa"></div>
+    <div class="caixa"></div>
+    
+    <Script>
+       const caixa = document.getElementsByClassName("caixa")
+       caixa[0].style.backgroundColor = "red"
+       caixa[1].style.bakgroundColor = "orange"
+       caixa[2].style.backgroundColor = "yellow"
+       caixa[3].style.backgroundColor = "green"
+       caixa[4].style.backgroundColor = "blue"
+        
+    </Script>
+</body>
+</html>

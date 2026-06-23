@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM-EX07 </title>
+    </head>
+    <style>
+    
+    .circulo{
+        border-radius: 100px;
+        height: 100px;
+        width: 100px;
+        box-shadow: 5px 5px 10px;
+        background-color: red;
+        margin-top: 20px;
+    }
+    .caixa{
+        height: 100px;
+        width: 100px;
+        background-color: blue;
+        box-shadow: 5px 5px 10px;
+        
+    }
+
+    </style>
+<body>
+    <div class = "caixa">
+        
+    </div>
+    <div class="circulo">
+
+    </div>
+    <button onclick = "trocarCor()">
+        troca de cor
+    </button>
+    
+    <Script>
+        function trocarCor(){
+            let caixa = document.querySelector(".caixa")
+            caixa.style.backgroundColor = "red"
+            let circulo = document.querySelector(".circulo")
+            circulo.style.backgroundColor = "blue"
+        }
+        
+    </Script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ATIVIDADE 8 </title>
+    </head>
+<body>
+    <h1>ATIVIDADE 8</h1>
+        <button ondblclick="exibirmensagem()">botao</button>
+        
+
+<script>
+    
+    function exibirmensagem(){
+     alert("modo gamer")
+
+    }
+
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ATIVIDADE lista 02 </title>
+    </head>
+    <style>
+        .caixa{
+            height: 100px;
+            width: 150px;
+            background-color: yellow;
+            box-shadow: 5px 5px 10px;
+            border-radius: 100px;
+        }
+    </style>
+<body>
+    <div class = "caixa">
+
+    </div>
+    
+    <Script>
+        let caixa = document.querySelector(".caixa")
+        caixa.style.backgroundColor = "purple"
+        
+        
+    </Script>
+</body>
+</html>

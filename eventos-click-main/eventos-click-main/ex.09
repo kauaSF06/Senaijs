@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>ATIVIDADE 8 </title>
+    </head>
+<body>
+    <h1>ATIVIDADE 8</h1>
+        <button onmouseover="exibirmensagem()">
+            botao
+        </button>
+        <button onclick="exibirmensagem2()">
+            botao2
+        </button>
+
+<script>
+    
+    function exibirmensagem(){
+     alert("clica se voce tem coragem")
+    }
+    function exibirmensagem2(){
+        alert("parabens voce e corajoso")
+    }
+</script>
+</body>
+</html>
